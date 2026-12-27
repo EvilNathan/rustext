@@ -1,3 +1,11 @@
+# rustext — Rust port (Fase 8)
+
+> **Rust rewrite** untuk [samp-server-rust](https://github.com/NathanKanaeru/samp-rust) (Fase 8 plugin ABI), clean-room dari `.inc`/README publik asli saja (source asli tidak dibaca/disalin). Kode Rust di [`rust/`](rust/): 6 native, konversi CP1251 eksplisit; hook paket RakNet BELUM ABI, 2 test. Ledger native/forward + bagian BELUM TERBUKTI: `rust/crates/plugin-rustext/QA-LEDGER.md`.
+>
+> Credits: plugin asli oleh penulis [ziggi/rustext](https://github.com/ziggi/rustext). Licence: licence repo asli (lihat LICENSE di repo ini) berlaku juga untuk rewrite Rust ini. Bagian dari [awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins), topic `samp-rust-plugin`. README asli di bawah.
+
+---
+
 # rustext
 Fix Russian text plugin for SA-MP: GameText's, TextDraw's and Menu's. Default russifier type is SanLtd.
 
